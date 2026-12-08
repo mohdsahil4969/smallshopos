@@ -1,1 +1,13 @@
-﻿{  "latestVersion": "1.0.9",  "versionCode": 10,  "minimumSupportedVersion": "1.0",  "releaseDate": 1730700000000,  "releaseNotes": "• Fixed payment gateway security: PRO is strictly gated by authentic bank-confirmed UPI payments\n• Hardened UTR validation against dummy, sequential, and synthetic references\n• Updated Google Apps Script webhook integration\n• Replaced deprecated icons and optimized rendering\n• Production Release v1.0.9 (Build 10)",  "android": {    "url": "https://raw.githubusercontent.com/mohdsahil4969/smallshopos/main/apk/SmartKhata-v1.0.9-release.apk",    "sha256": "7e8d2652353dc4914681ccf8b585f1bfc0e60de1896f71b4a7a4a251893418e1",    "sizeBytes": 4115936  }}
+{
+  "latestVersion": "1.0.11",
+  "versionCode": 12,
+  "minimumSupportedVersion": "1.0",
+  "releaseDate": 1733622540000,
+  "releaseNotes": "• New Home Shortcuts & In-App Calculator: Added Stock, Reports, Settings, and a built-in Phone-style Calculator\n• PRO Custom PDF Layout: Customize bill PDF template, accent color, font size, header placement, and footer\n• Billing Screen Fixes: Fixed customer selection with Full Udhaar, equalized Discount/Received boxes, added Add More Items flow, and fixed Huge font overflow\n• Clean Flat Buttons: Removed dark 3D shadow behind buttons for a crisper Paper & Ink look\n• Automated GPay PRO Checkout & Reusable 3-Tier License Codes\n• Munshi AI marked Coming Soon while under development\n• Production Release v1.0.11 (Build 12)",
+  "android": {
+    "url": "https://raw.githubusercontent.com/mohdsahil4969/smallshopos/main/apk/SmartKhata-v1.0.11-release.apk",
+    "parts": [],
+    "sha256": "a26ef0e9f1692c61cc3e607595a678175fa2977413a71635a103b8dbde36fefe",
+    "sizeBytes": 3971974
+  }
+}
